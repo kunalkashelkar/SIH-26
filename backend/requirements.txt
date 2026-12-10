@@ -12,5 +12,3 @@ alembic
 networkx
 reportlab
 playwright
-redis[hiredis]
-celery
